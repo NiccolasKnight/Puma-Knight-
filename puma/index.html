@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Puma, Tomas & Mama — A Small Memorial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" role="article" aria-label="Puma, Tomas and Mama memorial">
+    <header>
+      <div class="badge" aria-hidden="true">
+        <!-- simple cat + heart svg -->
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="white" stroke-width="1.6">
+          <path d="M20 36c0-8 6-14 12-14s12 6 12 14" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10 46c6-8 18-8 18-8s12 0 18 8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M32 50c5-6 12-6 16-2c4 4 0 10-8 12c-8-2-12-6-16-10z" fill="white" opacity="0.06"/>
+          <path d="M42 18c1.8 0 3 3 3 3s2-1 3-1c1 0 2 2 1 3-1 1-6 3-6 3s-3-1-5-3c-2-2-1-5 1-5z"/>
+        </svg>
+      </div>
+
+      <div>
+        <h1>Puma Bear Knight, Tomas Patton Knight &mdash; In Loving Memory</h1>
+        <p class="lead">A small page to hold the warmth, the quirks, and the way they were protectors for your family — especially your mom.</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="story">
+        <h2>How They Found You (and You Them)</h2>
+        <p>Puma came in quietly at first — a little black cat slipping in to share chicken nuggets and then your lap. He became Puma Bear Knight: bold, loving, and small in the world but enormous in presence. Tomas, a tuxedo cat with a steady heart, was a guardian and a messenger for your mom — sensitive, watchful, and loyal.</p>
+
+        <h2>Small Things That Said 'I Love You'</h2>
+        <p>Head bunts that woke you up, flopping like a fish for cuddles, the gentle insistence of sitting on someone who is ill — these were their rituals. Puma's fist-bump and Tomas's quiet guard are the little details that hold weight. They were companions who listened without words.</p>
+
+        <div class="memory" aria-live="polite">
+          <h3>A note you can keep</h3>
+          <p>"They were our quiet knights — watching, warning, and sitting still when the world needed soft. They taught us how to be present."</p>
+        </div>
+      </section>
+
+      <aside class="side" aria-label="Side memorial panel">
+
+        <div class="cat-card" role="group" aria-label="Puma Bear Knight">
+          <div class="cat-avatar" aria-hidden="true">
+            <!-- black cat silhouette -->
+            <svg viewBox="0 0 64 64" width="44" height="44" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M10 40c0-7 6-12 12-12s12 5 12 12v6H10v-6zM40 14c4 2 6 8 6 8s4 0 4 6c0 6-6 10-6 10s-6-4-10-4"/></svg>
+          </div>
+          <div>
+            <p class="cat-name">Puma Bear Knight</p>
+            <p class="cat-desc">The black cat who chose you. Belly rubs, big flops, and fist-bumps.</p>
+          </div>
+        </div>
+
+        <div class="cat-card" role="group" aria-label="Tomas Patton Knight">
+          <div class="cat-avatar" aria-hidden="true">
+            <!-- tuxedo cat motif -->
+            <svg viewBox="0 0 64 64" width="44" height="44" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12 36c0-6 6-12 14-12s14 6 14 12v6H12v-6zM36 14c0 4 4 6 6 6s4 0 6 4c0 6-6 10-6 10s-6-6-12-6"/></svg>
+          </div>
+          <div>
+            <p class="cat-name">Tomas Patton Knight</p>
+            <p class="cat-desc">Tuxedo sentinel — calm, attentive, and full of quiet strength.</p>
+          </div>
+        </div>
+
+        <div class="memory">
+          <h3>For your mom</h3>
+          <p>Hunter green to honor her steady, nourishing presence — the color she held close. This page remembers how much they loved and were loved in return.</p>
+        </div>
+
+        <div class="cta">
+          <button class="btn btn-keep" onclick="navigator.clipboard?.writeText(location.href).then(()=>alert('Link copied — you can save or share this page'))">Copy Page Link</button>
+          <button class="btn btn-share" onclick="alert('If you want a downloadable image or printable card, I can create one for you.')">Save as Card</button>
+        </div>
+
+        <svg class="pumpkin" width="160" height="160" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path fill="var(--pumpkin)" d="M32 6c6 0 12 5 14 11 4 0 6 6 6 10 0 6-4 12-10 14-2 6-8 10-10 10s-8-4-10-10c-6-2-10-8-10-14 0-4 2-10 6-10 2-6 8-11 14-11z" opacity="0.9"/>
+        </svg>
+
+      </aside>
+    </main>
+
+    <footer>
+      <div>Made with ❤ for those who keep us soft and brave.</div>
+      <div style="color:var(--paper);font-weight:600">Hunter Green • Pumpkin • Purple</div>
+    </footer>
+  </div>
+</body>
+</html>
